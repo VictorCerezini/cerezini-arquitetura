@@ -2,7 +2,7 @@
 
 Landing page do arquiteto Antônio Fernando Fadel Cerezini (CAU A7328-8). Ela está publicada no GitHub Pages.
 
-Site estático: `index.html`, `css/styles.css`, `js/main.js` e as fotos em `img/`. Não precisa de build. Para ver localmente, é só abrir o `index.html` no navegador.
+Site estático: `index.html`, `css/styles.css`, `js/main.js`, as fotos em `img/` e o vídeo dos projetos em `video/`. Não precisa de build. Para ver localmente, é só abrir o `index.html` no navegador.
 
 Sempre que mudar `css/styles.css` ou `js/main.js`, aumente o número `?v=` nos links do `index.html`. Sem isso, quem já abriu o site pode continuar vendo o CSS antigo, guardado no cache do navegador, junto com o HTML novo.
 

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=2026110501">
+  <link rel="stylesheet" href="css/styles.css?v=2026121701">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -89,6 +89,37 @@
             <p>O resultado são ambientes residenciais e comerciais de alta qualidade, que atendem às necessidades de cada cliente e agregam valor ao imóvel.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ VÍDEO ============ -->
+    <section class="showreel" aria-label="Vídeo dos projetos">
+      <div class="container showreel-grid">
+        <div class="showreel-label reveal">
+          <p class="section-label">Em movimento</p>
+          <p class="showreel-note">Um passeio de um minuto pelos três projetos.</p>
+        </div>
+        <figure class="showreel-frame reveal">
+          <div class="showreel-player">
+            <video class="showreel-video" width="848" height="478"
+                   poster="video/cerezini-projetos-capa.jpg"
+                   muted loop playsinline preload="metadata" controls>
+              <source src="video/cerezini-projetos.mp4" type="video/mp4">
+            </video>
+            <div class="showreel-controls" hidden>
+              <button type="button" class="showreel-btn" data-video="play" aria-label="Pausar vídeo">
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>
+              </button>
+              <button type="button" class="showreel-btn showreel-sound" data-video="sound" aria-label="Ativar som">
+                <svg class="i-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+                <svg class="i-sound" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></svg>
+                <span class="showreel-sound-label">Ativar som</span>
+              </button>
+            </div>
+          </div>
+          <figcaption>Residência Sustentável · Residência Boiçucanga · Residência Térrea Contemporânea</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -435,6 +466,6 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9.2 8.6c.2 2.6 3.4 5.9 6.1 6.2l1.2-1.5-2-1-1 .9c-1-.4-2.2-1.6-2.6-2.6l.9-1-1-2z"/></svg>
   </a>
 
-  <script src="js/main.js?v=2026110501"></script>
+  <script src="js/main.js?v=2026121701"></script>
 </body>
 </html>
